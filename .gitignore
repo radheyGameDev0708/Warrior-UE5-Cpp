@@ -1,0 +1,30 @@
+
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.VC.db
+*.VC.VC.opendb
+*.user
+*.sdf
+*.opensdf
+*.opendb
+
+# Build files
+*.pdb
+*.ilk
+*.obj
+*.pch
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
